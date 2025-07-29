@@ -1,0 +1,338 @@
+.contact_container {
+    height: fit-content;
+    padding-bottom: 50px;
+    margin-top: 300px;
+}
+.contact_container.persian {
+    font-family: Kalameh;
+}
+
+.contact_sections {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 65%;
+    margin: 0 auto;
+}
+
+.contact_right_section {
+    margin-bottom: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.inf_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    position: relative;
+    top: 50px;
+    transition: 0.5s;
+}
+.inf_box.show {
+    opacity: 1;
+    top: 0;
+}
+
+.inf_box span {
+    font-size: 36px;
+    color: #00ff9c;
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+
+.inf_box div {
+    letter-spacing: 1px;
+    font-size: 16px;
+    font-family: PoppinsBold;
+}
+.contact_container.persian .inf_box div {
+    font-family: KalamehMedium;
+}
+
+.inf_box div:nth-child(2) {
+    margin-top: 5px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #999;
+    font-family: Hacked;
+}
+
+.contact_left_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.contact_left_section form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    width: 100%;
+}
+.contact_container.persian .contact_left_section form {
+    direction: rtl;
+}
+
+.contact_left_section form input {
+    width: calc(49% - 40px);
+    padding: 20px;
+    border: none;
+    outline: 0;
+    position: relative;
+    top: 50px;
+    opacity: 0;
+    transition: 0.5s;
+    font-family: PoppinsRegular;
+}
+.contact_left_section form input.show {
+    top: 0;
+    opacity: 1;
+}
+.contact_container.persian .contact_left_section form input {
+    font-family: Kalameh;
+    direction: rtl;
+}
+
+.contact_left_section form textarea {
+    width: calc(100% - 40px);
+    padding: 20px;
+    border: none;
+    outline: 0;
+    transition: 0.5s;
+    position: relative;
+    top: 50px;
+    opacity: 0;
+    height: 200px;
+    resize: none;
+    margin: 25px 0;
+    font-family: PoppinsRegular;
+}
+.contact_left_section form textarea.show {
+    opacity: 1;
+    top: 0;
+}
+.contact_container.persian .contact_left_section form textarea {
+    font-family: Kalameh;
+    direction: rtl;
+}
+
+.contact_left_section form div {
+    outline: 0;
+    border: 1px solid #00ff9c;
+    background-color: #00ff9c;
+    color: #111;
+    padding: 15px 50px;
+    transition: 0.5s;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto;
+    position: relative;
+    top: 50px;
+    opacity: 0;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: PoppinsBold;
+}
+.contact_left_section form div.show {
+    top: 0;
+    opacity: 1;
+}
+.contact_left_section form div:hover {
+    background: none;
+    color: #00ff9c;
+}
+.contact_container.persian .contact_left_section form div {
+    font-family: KalamehMedium;
+}
+
+.title_box {
+    font-size: 40px;
+    color: #00ff9c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title_box div {
+    opacity: 0;
+    position: relative;
+    top: 50px;
+    transition: 0.5s;
+}
+.title_box div.show {
+    opacity: 1;
+    top: 0;
+}
+.contact_container.persian .title_box div {
+    font-family: KalamehMedium;
+}
+
+.title_box span {
+    font-size: 20px;
+    color: #999;
+    height: fit-content;
+    overflow: hidden;
+    border-right: 2px solid #999;
+    white-space: nowrap;
+    transform: translateY(-50%);
+    height: fit-content;
+    opacity: 0;
+    margin-top: 20px;
+}
+.title_box span.show {
+    opacity: 1;
+    animation: typewriter 2s steps(50) 1s 1 normal both,
+        blinkingCursor 500ms steps(50) infinite normal;
+}
+.contact_container.persian .title_box span {
+    border-right: none;
+    border-left: 2px solid #999;
+    direction: rtl;
+}
+.contact_container.persian .title_box span.show {
+    animation: typewriter2 2s steps(50) 1s 1 normal both,
+        blinkingCursor2 500ms steps(50) infinite normal;
+}
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+    to {
+        width: 170px;
+    }
+}
+@keyframes typewriter2 {
+    from {
+        width: 0;
+    }
+    to {
+        width: 190px;
+    }
+}
+@keyframes blinkingCursor {
+    from {
+        border-right-color: #00ff9c;
+    }
+    to {
+        border-right-color: transparent;
+    }
+}
+@keyframes blinkingCursor2 {
+    from {
+        border-left-color: #00ff9c;
+    }
+    to {
+        border-left-color: transparent;
+    }
+}
+
+@media (max-width: 1500px) {
+    .inf_box span {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .inf_box span {
+        font-size: 26px;
+    }
+
+    .inf_box div {
+        font-size: 14px;
+    }
+
+    .inf_box div:nth-child(2) {
+        margin-top: 0px;
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .contact_left_section form textarea {
+        height: 150px;
+    }
+}
+
+@media (max-width: 850px) {
+    .contact_right_section {
+        margin-bottom: 30px;
+    }
+
+    .contact_sections {
+        width: 95%;
+    }
+
+    .inf_box {
+        width: 50%;
+        margin-bottom: 50px;
+    }
+
+    .contact_left_section form textarea {
+        margin: 20px 0;
+    }
+
+    .contact_left_section form div {
+        width: 100%;
+        padding: 15px 0;
+        font-size: 14px;
+    }
+
+    .title_box {
+        font-size: 30px;
+    }
+
+    .title_box span {
+        font-size: 16px;
+    }
+    @keyframes typewriter {
+        from {
+            width: 0;
+        }
+        to {
+            width: 140px;
+        }
+    }
+    @keyframes typewriter2 {
+        from {
+            width: 0;
+        }
+        to {
+            width: 150px;
+        }
+    }
+}
+
+@media (max-width: 580px) {
+    .contact_container {
+        margin-top: 150px;
+    }
+
+    .inf_box span {
+        font-size: 24px;
+    }
+
+    .inf_box div {
+        font-size: 10px;
+    }
+
+    .inf_box div:nth-child(2) {
+        font-size: 12px;
+    }
+
+    .contact_left_section form input {
+        width: calc(100% - 40px);
+        margin-bottom: 20px;
+    }
+
+    .contact_left_section form textarea {
+        margin: 0 0 20px 0;
+    }
+}

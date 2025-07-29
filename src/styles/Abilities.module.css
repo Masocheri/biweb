@@ -1,0 +1,146 @@
+.abilities_container {
+    width: calc(100% - 120px);
+    margin: 200px 60px 0 60px;
+}
+
+.abilities_main_title {
+    font-size: 40px;
+    color: #00ff9c;
+    margin-bottom: 60px;
+    opacity: 0;
+    transition: 0.5s;
+    position: relative;
+    top: 100px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+}
+.abilities_main_title.show {
+    top: 0;
+    opacity: 1;
+}
+.abilities_main_title.persian {
+    direction: rtl;
+    font-family: KalamehMedium;
+}
+
+.abilities_main_title span {
+    width: 20px;
+    height: 5px;
+    margin-right: 20px;
+    background-color: #00ff9c;
+    border-radius: 0 50% 50% 0;
+}
+.abilities_main_title.persian span {
+    border-radius: 50% 0 0 50%;
+    margin: 0 0 0 20px;
+}
+
+.abilities {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.ability {
+    width: 47%;
+    background: linear-gradient(#111, #0f0f0f, 180deg);
+    margin-bottom: 90px;
+    position: relative;
+    top: 100px;
+    transition: 0.5s;
+    opacity: 0;
+}
+.ability.show {
+    opacity: 1;
+    top: 0;
+}
+
+.ability_information {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.ability_title {
+    font-size: 22px;
+}
+
+.ability_percent {
+    color: #00ff9c;
+}
+
+.ability_row {
+    position: relative;
+    width: 100%;
+    height: 2px;
+    background-color: #333;
+}
+
+.ability_progress {
+    height: 100%;
+    background-color: #00ff9c;
+    position: relative;
+}
+
+.progress_circle {
+    position: absolute;
+    right: 0;
+    background-color: #0f0f0f;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    bottom: -7px;
+    border: 1px solid #00ff9c;
+}
+
+@media (max-width: 1200px) {
+    .abilities_main_title {
+        font-size: 30px;
+    }
+
+    .ability_information {
+        font-size: 16px;
+    }
+
+    .ability_title {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 850px) {
+    .abilities_container {
+        width: calc(100% - 60px);
+        margin: 200px 30px 0 30px;
+    }
+
+    .abilities_main_title span {
+        margin-right: 10px;
+        height: 3px;
+        width: 15px;
+    }
+}
+
+@media (max-width: 580px) {
+    .ability {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .progress_circle {
+        width: 10px;
+        height: 10px;
+        bottom: -5px;
+    }
+
+    .ability_information {
+        font-size: 14px;
+    }
+
+    .ability_title {
+        font-size: 14px;
+    }
+}
