@@ -51,7 +51,7 @@ export default function Contact({ language }) {
 
     const sendMessage = (userName, userNumber, userMessage) => {
         axios
-            .post("https://7484ab5e3fd3ef.lhr.life/send/", {
+            .post("https://biweb-api.liara.run/send/", {
                 name: userName,
                 number: userNumber,
                 body: userMessage,
