@@ -1,0 +1,53 @@
+@font-face {
+    font-family: PoppinsRegular;
+    src: url(../../public/fonts/Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: PoppinsBold;
+    src: url(../../public/fonts/Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: Hacked;
+    src: url(../../public/fonts/Hacked-KerX.ttf);
+}
+
+@font-face {
+    font-family: Kalameh;
+    src: url(../../public/fonts/Kalameh-Regular.ttf);
+}
+
+@font-face {
+    font-family: KalamehBold;
+    src: url(../../public/fonts/Kalameh-Black.ttf);
+}
+
+@font-face {
+    font-family: KalamehMedium;
+    src: url(../../public/fonts/Kalameh-Medium.ttf);
+}
+
+html {
+    height: fit-content;
+    background: linear-gradient(#0f0f0f, #001e13);
+}
+body {
+    font-family: Hacked;
+    font-size: 18px;
+    color: #fff;
+    overflow-x: hidden;
+    margin: 0;
+}
+body::-webkit-scrollbar {
+    width: 0;
+}
+body::-webkit-scrollbar-track {
+    background: none;
+}
+body::-webkit-scrollbar-thumb {
+    background: none;
+}
+body::-webkit-scrollbar-thumb:hover {
+    background: none;
+}
